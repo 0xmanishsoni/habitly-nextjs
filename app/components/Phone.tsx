@@ -10,7 +10,7 @@ const markup = screens.map((screen) => ({ __html: screen }));
 
 interface PhoneProps {
   mode: number;
-  onMode: (mode: number) => void;
+  onMode?: (mode: number) => void;
   checked: Habits;
   setChecked: UpdateHabits;
   session: ReturnType<typeof usePhoneSession>;
@@ -100,13 +100,16 @@ export default function Phone({
       (b.firstElementChild as SVGElement).style.display = running ? "none" : "";
       b.classList.toggle("timer-running", running);
       const ring = root.querySelector("circle[stroke-dasharray]");
-      if (ring)
+      if (ring instanceof SVGCircleElement) {
+        // Never animate a reset or pause through stale countdown values.
+        ring.style.transitionDuration = running ? "100ms" : "0ms";
         ring.setAttribute(
           "stroke-dashoffset",
           String(
             Number(ring.getAttribute("stroke-dasharray")) * (remaining / total),
           ),
         );
+      }
     }
     if (mode === 3) {
       const labels = monthly ? months : days;
@@ -144,7 +147,7 @@ export default function Phone({
     if (!b) return;
     const name = b.dataset.action,
       text = b.textContent.trim();
-    if (tabs.includes(text)) return onMode(tabs.indexOf(text));
+    if (tabs.includes(text)) return onMode?.(tabs.indexOf(text));
     if (isHabit(name))
       return setChecked((old) => ({ ...old, [name]: !old[name] }));
     if (name === "Start") toggleTimer();

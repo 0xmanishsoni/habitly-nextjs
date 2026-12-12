@@ -42,7 +42,13 @@ export default function Controls() {
     const panel = document.querySelector('#use-cases [role="tabpanel"]');
     const renderRoutine = panel && createRoutinePreview(panel);
     const disableDemos = enableFeatureDemos();
-    const disableHero = enableHeroMotion();
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    let disableHero = enableHeroMotion();
+    function refreshHero() {
+      disableHero();
+      disableHero = enableHeroMotion();
+    }
+    motion.addEventListener("change", refreshHero);
     const root = document.documentElement;
     root.classList.toggle(
       "dark",
@@ -202,6 +208,7 @@ export default function Controls() {
     document.addEventListener("input", search);
     document.addEventListener("submit", submit);
     return () => {
+      motion.removeEventListener("change", refreshHero);
       disableHero();
       disableDemos();
       window.removeEventListener("scroll", sticky);
@@ -238,7 +245,8 @@ export default function Controls() {
         createPortal(
           <Phone
             mode={slot.closest("#inside") ? tourStage : mode}
-            onMode={slot.closest("#inside") ? setTourStage : setMode}
+            // ScrollMotion selects the tour screen together with its caption.
+            onMode={slot.closest("#inside") ? undefined : setMode}
             checked={checked}
             setChecked={setChecked}
             session={session}

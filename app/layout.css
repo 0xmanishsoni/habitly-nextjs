@@ -92,3 +92,20 @@ header.is-scrolled{background:var(--background);border-color:var(--border)}
 #top .habit-phone{transform:var(--hero-pose,none);backface-visibility:hidden}
 #features button[aria-pressed=true]{outline:initial}#features button:focus-visible{outline:2px solid var(--brand)}
 .timer-running:after{content:"";width:18px;height:22px;border-inline:6px solid currentColor}
+
+/* Mark the current step even at the very start of its scroll range. */
+#inside ol li:has(button[aria-current="step"]) > :first-child {
+ background-color:color-mix(in srgb,var(--brand) 32%,var(--border));
+}
+@media(prefers-reduced-motion:reduce){
+ .habit-screen circle[stroke-dasharray],#inside ol button>*{transition:none!important}
+}
+@media(min-width:1024px) and (max-height:460px){
+ #inside .sticky>.container-page{padding-block:4.5rem .75rem}
+ #inside .sticky h2{max-width:none;font-size:1.6rem}
+ #inside .sticky div:has(>h2){gap:.375rem}
+ #inside .sticky ol{margin-top:.5rem}
+ #inside .sticky ol button{padding-block:.25rem}
+ #inside .sticky ol button>span:first-child>span{font-size:1.125rem}
+ #inside .sticky ol button>span:last-child p{line-height:1.35}
+}
