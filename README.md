@@ -1,6 +1,6 @@
 # Habitly Website
 
-The Next.js marketing website for Habitly, a habit tracker with daily check-ins, streaks, and focus sessions.
+The Next.js and TypeScript marketing website for Habitly, a habit tracker with daily check-ins, streaks, and focus sessions.
 
 ![Habitly homepage](docs/screenshots/desktop.png)
 
@@ -51,4 +51,4 @@ Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
 
 ## Production
 
-Run `npm run build` to generate the static site in `out/`.
+Run `npm run typecheck` to check types and `npm run build` to generate the static site in `out/`.
