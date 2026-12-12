@@ -2,9 +2,28 @@
 
 A responsive Next.js website for a habit-tracking app. Visitors can check off a habit, explore a streak calendar, and try a focus timer directly inside the phone preview.
 
-**[Run locally](#run-locally)** · **[Mobile previews](#mobile-previews)** · **[Customize the site](#customize-the-site)** · **[Download ZIP](https://github.com/0xmanishsoni/habitly-nextjs/archive/refs/heads/main.zip)**
+**[Run locally](#run-locally)** · **[Desktop previews](#desktop-previews)** · **[Mobile previews](#mobile-previews)** · **[Customize the site](#customize-the-site)** · **[Download ZIP](https://github.com/0xmanishsoni/habitly-nextjs/archive/refs/heads/main.zip)**
 
 [![Habitly desktop homepage with an interactive phone, daily checklist and year-long activity grid](docs/screenshots/desktop.png)](docs/screenshots/desktop.png)
+
+## Desktop previews
+
+Select any screenshot to see it at full size.
+
+| Interactive tour | Fitness routine · Dark mode |
+| :---: | :---: |
+| [![Four-step product tour with the reading timer running](docs/screenshots/desktop-tour.png)](docs/screenshots/desktop-tour.png) | [![Workout tracking and routine tabs in dark mode](docs/screenshots/desktop-use-cases.png)](docs/screenshots/desktop-use-cases.png) |
+| **Pricing plans** | **Habit journal** |
+| [![Free, Pro and Family plans with monthly and yearly billing](docs/screenshots/desktop-pricing.png)](docs/screenshots/desktop-pricing.png) | [![Three illustrated articles about building habits](docs/screenshots/desktop-blog.png)](docs/screenshots/desktop-blog.png) |
+| **Integrations · Dark mode** | **App download** |
+| [![Habitly surrounded by connected app icons](docs/screenshots/desktop-integrations.png)](docs/screenshots/desktop-integrations.png) | [![Download buttons, QR code and phone preview](docs/screenshots/desktop-download.png)](docs/screenshots/desktop-download.png) |
+
+<details>
+<summary>Explore the full feature grid</summary>
+
+[![Desktop feature cards for reminders, streaks, widgets, watch support and privacy](docs/screenshots/desktop-features.png)](docs/screenshots/desktop-features.png)
+
+</details>
 
 ## Run locally
 
