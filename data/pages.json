@@ -1,0 +1,384 @@
+{
+  "about": {
+    "title": "About \u2014 Habitly",
+    "files": [
+      "about/0-header.html",
+      "about/1-div.html",
+      "about/2-section.html",
+      "about/3-section.html",
+      "about/4-section.html",
+      "about/5-section.html"
+    ]
+  },
+  "blog": {
+    "title": "Blog \u2014 Habitly",
+    "files": [
+      "blog/0-header.html",
+      "blog/1-div.html"
+    ]
+  },
+  "blog__designing-reminders-that-dont-nag": {
+    "title": "Designing reminders that don't nag \u2014 Habitly",
+    "files": [
+      "blog__designing-reminders-that-dont-nag/0-article.html",
+      "blog__designing-reminders-that-dont-nag/1-section.html",
+      "blog__designing-reminders-that-dont-nag/2-div.html"
+    ]
+  },
+  "blog__habit-stacking-a-practical-guide": {
+    "title": "Habit stacking: a practical guide \u2014 Habitly",
+    "files": [
+      "blog__habit-stacking-a-practical-guide/0-article.html",
+      "blog__habit-stacking-a-practical-guide/1-section.html",
+      "blog__habit-stacking-a-practical-guide/2-div.html"
+    ]
+  },
+  "blog__how-to-recover-from-a-broken-streak": {
+    "title": "How to recover from a broken streak \u2014 Habitly",
+    "files": [
+      "blog__how-to-recover-from-a-broken-streak/0-article.html",
+      "blog__how-to-recover-from-a-broken-streak/1-section.html",
+      "blog__how-to-recover-from-a-broken-streak/2-div.html"
+    ]
+  },
+  "blog__morning-routines-120000-people": {
+    "title": "What 120,000 people taught us about morning routines \u2014 Habitly",
+    "files": [
+      "blog__morning-routines-120000-people/0-article.html",
+      "blog__morning-routines-120000-people/1-section.html",
+      "blog__morning-routines-120000-people/2-div.html"
+    ]
+  },
+  "blog__why-two-minute-habits-work": {
+    "title": "Why two-minute habits work \u2014 Habitly",
+    "files": [
+      "blog__why-two-minute-habits-work/0-article.html",
+      "blog__why-two-minute-habits-work/1-section.html",
+      "blog__why-two-minute-habits-work/2-div.html"
+    ]
+  },
+  "careers": {
+    "title": "Careers \u2014 Habitly",
+    "files": [
+      "careers/0-header.html",
+      "careers/1-section.html",
+      "careers/2-section.html",
+      "careers/3-roles.html"
+    ]
+  },
+  "changelog": {
+    "title": "Changelog \u2014 Habitly",
+    "files": [
+      "changelog/0-header.html",
+      "changelog/1-div.html"
+    ]
+  },
+  "contact": {
+    "title": "Contact \u2014 Habitly",
+    "files": [
+      "contact/0-header.html",
+      "contact/1-div.html"
+    ]
+  },
+  "help": {
+    "title": "Help center \u2014 Habitly",
+    "files": [
+      "help/0-header.html",
+      "help/1-section.html",
+      "help/2-section.html",
+      "help/3-section.html"
+    ]
+  },
+  "help__app-lock": {
+    "title": "Lock Habitly with Face ID or fingerprint \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__app-lock/0-nav.html",
+      "help__app-lock/1-header.html",
+      "help__app-lock/2-div.html"
+    ]
+  },
+  "help__apple-watch-and-wear-os": {
+    "title": "Use Habitly on Apple Watch or Wear OS \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__apple-watch-and-wear-os/0-nav.html",
+      "help__apple-watch-and-wear-os/1-header.html",
+      "help__apple-watch-and-wear-os/2-div.html"
+    ]
+  },
+  "help__cancel-subscription": {
+    "title": "Cancel your subscription \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__cancel-subscription/0-nav.html",
+      "help__cancel-subscription/1-header.html",
+      "help__cancel-subscription/2-div.html"
+    ]
+  },
+  "help__choosing-habits-that-stick": {
+    "title": "Choosing habits that stick \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__choosing-habits-that-stick/0-nav.html",
+      "help__choosing-habits-that-stick/1-header.html",
+      "help__choosing-habits-that-stick/2-div.html"
+    ]
+  },
+  "help__connect-health": {
+    "title": "Connect Apple Health or Health Connect \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__connect-health/0-nav.html",
+      "help__connect-health/1-header.html",
+      "help__connect-health/2-div.html"
+    ]
+  },
+  "help__create-your-first-habit": {
+    "title": "Create your first habit \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__create-your-first-habit/0-nav.html",
+      "help__create-your-first-habit/1-header.html",
+      "help__create-your-first-habit/2-div.html"
+    ]
+  },
+  "help__delete-your-data": {
+    "title": "Delete your data \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__delete-your-data/0-nav.html",
+      "help__delete-your-data/1-header.html",
+      "help__delete-your-data/2-div.html"
+    ]
+  },
+  "help__export-your-data": {
+    "title": "Export your data \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__export-your-data/0-nav.html",
+      "help__export-your-data/1-header.html",
+      "help__export-your-data/2-div.html"
+    ]
+  },
+  "help__fix-a-missed-check-in": {
+    "title": "Fix a missed or wrong check-in \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__fix-a-missed-check-in/0-nav.html",
+      "help__fix-a-missed-check-in/1-header.html",
+      "help__fix-a-missed-check-in/2-div.html"
+    ]
+  },
+  "help__flexible-schedules": {
+    "title": "Set a flexible schedule \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__flexible-schedules/0-nav.html",
+      "help__flexible-schedules/1-header.html",
+      "help__flexible-schedules/2-div.html"
+    ]
+  },
+  "help__free-trial": {
+    "title": "How the 14-day free trial works \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__free-trial/0-nav.html",
+      "help__free-trial/1-header.html",
+      "help__free-trial/2-div.html"
+    ]
+  },
+  "help__free-vs-pro": {
+    "title": "What's included in Free, Pro and Family \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__free-vs-pro/0-nav.html",
+      "help__free-vs-pro/1-header.html",
+      "help__free-vs-pro/2-div.html"
+    ]
+  },
+  "help__goals-with-amounts": {
+    "title": "Track amounts, not just yes or no \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__goals-with-amounts/0-nav.html",
+      "help__goals-with-amounts/1-header.html",
+      "help__goals-with-amounts/2-div.html"
+    ]
+  },
+  "help__habit-stacking": {
+    "title": "Link habits with habit stacking \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__habit-stacking/0-nav.html",
+      "help__habit-stacking/1-header.html",
+      "help__habit-stacking/2-div.html"
+    ]
+  },
+  "help__home-screen-widgets": {
+    "title": "Add home screen and lock screen widgets \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__home-screen-widgets/0-nav.html",
+      "help__home-screen-widgets/1-header.html",
+      "help__home-screen-widgets/2-div.html"
+    ]
+  },
+  "help__how-streaks-are-counted": {
+    "title": "How streaks are counted \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__how-streaks-are-counted/0-nav.html",
+      "help__how-streaks-are-counted/1-header.html",
+      "help__how-streaks-are-counted/2-div.html"
+    ]
+  },
+  "help__install-habitly": {
+    "title": "Install Habitly on iPhone or Android \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__install-habitly/0-nav.html",
+      "help__install-habitly/1-header.html",
+      "help__install-habitly/2-div.html"
+    ]
+  },
+  "help__move-to-a-new-phone": {
+    "title": "Move to a new phone \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__move-to-a-new-phone/0-nav.html",
+      "help__move-to-a-new-phone/1-header.html",
+      "help__move-to-a-new-phone/2-div.html"
+    ]
+  },
+  "help__reminders-not-arriving": {
+    "title": "Reminders aren't showing up \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__reminders-not-arriving/0-nav.html",
+      "help__reminders-not-arriving/1-header.html",
+      "help__reminders-not-arriving/2-div.html"
+    ]
+  },
+  "help__request-a-refund": {
+    "title": "Request a refund \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__request-a-refund/0-nav.html",
+      "help__request-a-refund/1-header.html",
+      "help__request-a-refund/2-div.html"
+    ]
+  },
+  "help__restore-a-purchase": {
+    "title": "Restore a purchase \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__restore-a-purchase/0-nav.html",
+      "help__restore-a-purchase/1-header.html",
+      "help__restore-a-purchase/2-div.html"
+    ]
+  },
+  "help__smart-reminders": {
+    "title": "How smart reminders work \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__smart-reminders/0-nav.html",
+      "help__smart-reminders/1-header.html",
+      "help__smart-reminders/2-div.html"
+    ]
+  },
+  "help__streak-freeze": {
+    "title": "Use a streak freeze \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__streak-freeze/0-nav.html",
+      "help__streak-freeze/1-header.html",
+      "help__streak-freeze/2-div.html"
+    ]
+  },
+  "help__streak-lost-after-time-zone": {
+    "title": "My streak reset after travelling \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__streak-lost-after-time-zone/0-nav.html",
+      "help__streak-lost-after-time-zone/1-header.html",
+      "help__streak-lost-after-time-zone/2-div.html"
+    ]
+  },
+  "help__sync-between-devices": {
+    "title": "Sync between phone, tablet and watch \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__sync-between-devices/0-nav.html",
+      "help__sync-between-devices/1-header.html",
+      "help__sync-between-devices/2-div.html"
+    ]
+  },
+  "help__the-today-screen": {
+    "title": "Understanding the Today screen \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__the-today-screen/0-nav.html",
+      "help__the-today-screen/1-header.html",
+      "help__the-today-screen/2-div.html"
+    ]
+  },
+  "help__vacation-mode": {
+    "title": "Pause everything with vacation mode \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__vacation-mode/0-nav.html",
+      "help__vacation-mode/1-header.html",
+      "help__vacation-mode/2-div.html"
+    ]
+  },
+  "help__where-your-data-lives": {
+    "title": "Where your data is stored \u2014 Help center \u2014 Habitly",
+    "files": [
+      "help__where-your-data-lives/0-nav.html",
+      "help__where-your-data-lives/1-header.html",
+      "help__where-your-data-lives/2-div.html"
+    ]
+  },
+  "home": {
+    "title": "Habitly \u2014 The habit tracker that makes showing up easy",
+    "files": [
+      "home/0-top.html",
+      "home/1-section.html",
+      "home/2-inside.html",
+      "home/3-features.html",
+      "home/4-use-cases.html",
+      "home/5-section.html",
+      "home/6-integrations.html",
+      "home/7-testimonials.html",
+      "home/8-pricing.html",
+      "home/9-faq.html",
+      "home/10-blog.html",
+      "home/11-download.html"
+    ]
+  },
+  "press": {
+    "title": "Press kit \u2014 Habitly",
+    "files": [
+      "press/0-header.html",
+      "press/1-section.html"
+    ]
+  },
+  "pricing": {
+    "title": "Pricing \u2014 Habitly",
+    "files": [
+      "pricing/0-header.html",
+      "pricing/1-h2.html",
+      "pricing/2-div.html",
+      "pricing/3-section.html",
+      "pricing/4-section.html",
+      "pricing/5-section.html"
+    ]
+  },
+  "privacy": {
+    "title": "Privacy policy \u2014 Habitly",
+    "files": [
+      "privacy/0-header.html",
+      "privacy/1-div.html"
+    ]
+  },
+  "teams": {
+    "title": "Habitly for teams \u2014 Habitly",
+    "files": [
+      "teams/0-header.html",
+      "teams/1-h2.html",
+      "teams/2-section.html",
+      "teams/3-section.html",
+      "teams/4-section.html",
+      "teams/5-section.html"
+    ]
+  },
+  "terms": {
+    "title": "Terms of service \u2014 Habitly",
+    "files": [
+      "terms/0-header.html",
+      "terms/1-div.html"
+    ]
+  },
+  "waitlist": {
+    "title": "Join the beta \u2014 Habitly",
+    "files": [
+      "waitlist/0-header.html",
+      "waitlist/1-div.html",
+      "waitlist/2-section.html"
+    ]
+  }
+}

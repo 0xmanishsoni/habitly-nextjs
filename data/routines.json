@@ -1,0 +1,182 @@
+[
+  {
+    "id": "fitness",
+    "label": "Fitness",
+    "title": "Train consistently, log nothing twice",
+    "pitch": "Runs, lifts and steps come in from Health automatically. You see the week's training load at a glance and a freeze covers the rest day you didn't plan.",
+    "habits": [
+      {
+        "name": "Morning run",
+        "meta": "5 km, from Health",
+        "icon": "run",
+        "done": true
+      },
+      {
+        "name": "Strength",
+        "meta": "3× a week",
+        "icon": "dumbbell",
+        "done": true
+      },
+      {
+        "name": "Walk",
+        "meta": "8,000 steps",
+        "icon": "steps",
+        "done": false
+      },
+      {
+        "name": "Drink water",
+        "meta": "8 glasses",
+        "icon": "water",
+        "done": false
+      }
+    ],
+    "stat": {
+      "value": "3×",
+      "label": "fewer manual check-ins for people who connect Health"
+    },
+    "quote": {
+      "text": "It reads my runs from Health, so I never log anything twice. The weekly bars keep me honest about rest days.",
+      "name": "Jordan Ellis",
+      "role": "Marathon runner"
+    },
+    "screen": {
+      "title": "Training",
+      "streak": 312
+    }
+  },
+  {
+    "id": "study",
+    "label": "Study",
+    "title": "Turn study time into a streak",
+    "pitch": "Run a focus timer for each subject and the minutes count towards the habit. Spaced-repetition reviews and a phone-free hour sit on the same list.",
+    "habits": [
+      {
+        "name": "Deep work",
+        "meta": "2 × 50 min focus",
+        "icon": "timer",
+        "done": true
+      },
+      {
+        "name": "Flashcards",
+        "meta": "100 reviews",
+        "icon": "cards",
+        "done": true
+      },
+      {
+        "name": "Read a chapter",
+        "meta": "Evening",
+        "icon": "book",
+        "done": false
+      },
+      {
+        "name": "Phone-free hour",
+        "meta": "Before 10pm",
+        "icon": "phone-off",
+        "done": false
+      }
+    ],
+    "stat": {
+      "value": "41 min",
+      "label": "more focused study a day after four weeks, on average"
+    },
+    "quote": {
+      "text": "Focus timer and habits in one place. My study routine finally sticks, even in exam season.",
+      "name": "Priya Raman",
+      "role": "Medical student"
+    },
+    "screen": {
+      "title": "Study",
+      "streak": 96
+    }
+  },
+  {
+    "id": "mindfulness",
+    "label": "Mindfulness",
+    "title": "A calmer routine, one breath at a time",
+    "pitch": "Gentle reminders arrive when you usually have a moment, never during a meeting. Mindful minutes sync to Health, and the journal prompt is one line long.",
+    "habits": [
+      {
+        "name": "Breathe",
+        "meta": "10 min, morning",
+        "icon": "breathe",
+        "done": true
+      },
+      {
+        "name": "Gratitude",
+        "meta": "Three things",
+        "icon": "heart",
+        "done": true
+      },
+      {
+        "name": "Daylight walk",
+        "meta": "15 min outside",
+        "icon": "sun",
+        "done": true
+      },
+      {
+        "name": "Journal",
+        "meta": "One line, evening",
+        "icon": "journal",
+        "done": false
+      }
+    ],
+    "stat": {
+      "value": "87%",
+      "label": "still meditating 30 days after their first session"
+    },
+    "quote": {
+      "text": "I recommend it to my students. The reminders are gentle, never naggy — that matters for this kind of habit.",
+      "name": "Aisha Bello",
+      "role": "Yoga teacher"
+    },
+    "screen": {
+      "title": "Mindful",
+      "streak": 189
+    }
+  },
+  {
+    "id": "sleep",
+    "label": "Sleep",
+    "title": "Wind down on time, wake up rested",
+    "pitch": "Set a bedtime window and Habitly checks it off from your sleep data. An evening stack — no caffeine after two, screens off, lights low — makes the window easy to hit.",
+    "habits": [
+      {
+        "name": "No coffee after 2pm",
+        "meta": "Afternoon",
+        "icon": "coffee",
+        "done": true
+      },
+      {
+        "name": "Screens off",
+        "meta": "10:15pm",
+        "icon": "phone-off",
+        "done": false
+      },
+      {
+        "name": "In bed by 10:45",
+        "meta": "From sleep data",
+        "icon": "bed",
+        "done": false
+      },
+      {
+        "name": "Sleep 7.5 hours",
+        "meta": "From Health",
+        "icon": "moon",
+        "done": false
+      }
+    ],
+    "stat": {
+      "value": "38 min",
+      "label": "earlier average bedtime after the first month"
+    },
+    "quote": {
+      "text": "Streak freeze is the feature. A sick kid at 3am no longer means starting over.",
+      "name": "Leo Martins",
+      "role": "Father of two"
+    },
+    "screen": {
+      "title": "Evening",
+      "streak": 148
+    }
+  }
+]
